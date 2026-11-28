@@ -17,6 +17,26 @@
 <p align="center">
   <img src="https://i.pinimg.com/1200x/10/1c/cf/101ccf27867939b54e5b1806cc588756.jpg" width="100%" />
 </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/{{username}}/{{username}}/output/pacman-contribution-graph.svg" alt="pacman contribution graph" width="100%" />
+</p>
 
+<p align="center">
+  <strong>{{name}}</strong> · <em>{{tagline}}</em>
+</p>
+
+<p align="center">
+  <code>HIGH SCORE · {{commit_count}}</code> ·
+  <code>STREAK · {{streak_days}}d</code> ·
+  <code>STAGE · {{current_stage}}</code>
+</p>
+
+---
+
+### currently
+
+{{currently_paragraph}}
+
+[{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})
 
 
